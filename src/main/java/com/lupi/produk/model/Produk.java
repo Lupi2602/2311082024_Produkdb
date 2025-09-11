@@ -15,6 +15,5 @@ public class Produk {
     private String nama;
     private String satuan;
     private double harga;
-    
 
 }
